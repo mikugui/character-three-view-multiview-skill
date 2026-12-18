@@ -1,10 +1,10 @@
 <div align="center">
 
-# 横版角色设定板
+# 漫剧人物三视图与人物多视图 Skill
 
-### Character Sheet Board
+### Character Three-View & Multi-View Sheet Skill
 
-把角色立绘整理成一眼看全的设定资料
+用于 AI 漫剧人物三视图、角色多视图与横版角色设定板制作的 AI Skill，支持正面、侧面、背面、表情、服装与配件拆解。
 
 **单图快速预览 · 多图独立返工 · 原生像素拼板 · 记录可追溯**
 
@@ -27,7 +27,13 @@
 
 以下示例由本仓库维护者提供。其中“异环／妮夏”“秧秧／玄翎”为用户提供的游戏角色素材，名称与版本标签沿用文件名。这批示例独立于 lmy414 的 AI 娘图集，与上游图集的角色原作者署名无关。点击图片可查看大图。
 
-### 单图版 · 秧秧／玄翎
+### 秧秧／玄翎 · 两种版本展示
+
+**22 图版展示**
+
+[![秧秧玄翎22图版人物三视图与多视图设定板](docs/images/yangyang-22.jpg)](docs/images/yangyang-22.jpg)
+
+**单图版展示**
 
 [![秧秧玄翎单图版横版设定板](docs/images/yangyang-single.png)](docs/images/yangyang-single.png)
 
@@ -164,4 +170,4 @@ python -m pip install -r requirements.txt
 
 沿用原项目适用于其脚本和补全工作的 **CC BY-NC-SA 4.0**，即署名、非商业性使用、相同方式共享。见 [LICENSE](LICENSE) 与保留的 [上游许可原文](UPSTREAM-LICENSE.txt)。
 
-本项目以公开源码和技能资料的形式分享。该许可含非商业限制，不属于 OSI 定义的开源软件许可证。展示图片独立列于 [素材说明](docs/IMAGE-SOURCES.md)，不据此宣称第三方角色形象的权利。
+本项目以公开源码和技能资料的形式分享。该许可含非商业限制，不属于 OSI 定义的开源软件许可证。上方展示图片由维护者提供，不自动适用技能与脚本的许可，本仓库不据此宣称第三方角色形象的权利。
